@@ -1,4 +1,4 @@
-struct Executor<const MATSIZE: usize, const STACKLEN: usize = 10> {
+pub struct Executor<const MATSIZE: usize, const STACKLEN: usize = 10> {
     pm: &'static [i8; 10],
     flow: &'static i8,
     idx: i8,
@@ -12,7 +12,7 @@ struct Executor<const MATSIZE: usize, const STACKLEN: usize = 10> {
 }
 
 impl<const MATSIZE: usize, const STACKLEN: usize> Executor<MATSIZE, STACKLEN> {
-    fn new() -> Self {
+    pub fn new() -> Self {
         return Executor {
             pm: &[0; 10],
             flow: &0,
@@ -28,7 +28,7 @@ impl<const MATSIZE: usize, const STACKLEN: usize> Executor<MATSIZE, STACKLEN> {
     }
 
 
-    fn execute(&mut self, code: &str) {
+    pub fn execute(&mut self, code: &str) {
         for c in code.chars() {
             match c {
                 '>' => {self.idx += 1; self.flow = &0},
