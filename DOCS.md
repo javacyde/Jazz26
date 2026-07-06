@@ -1,5 +1,5 @@
 # Commands
-### A full list of commands in Jazz
+### A full list of commands in Brainblast
 ### From BF:
 - `>`: Move pointer to the right by 1 cell
 - `<`: Move pointer to the left by 1 cell
