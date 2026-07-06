@@ -15,7 +15,7 @@
 - `v`: Move pointer down by 1 cell
 - `!`: Print out integer value of current cell, unformatted
 - `#`: Start/end comment; interpreter ignores what's between two of these ***(TBA)***
-- `{00-ff}`: Insert a specific value into current cell (reads hex) ***(TBA)***
+- `{00-ff}`: Insert a specific value into current cell (reads hex)
 - `"..."`: Assign characters between the quote marks into the matrix; substitute for long chains of `{..}>{..}>` ***(TBA)***
 
 ### Stack based Commands: ***(TBA)***
