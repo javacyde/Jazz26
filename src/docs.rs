@@ -1,5 +1,6 @@
 pub fn print_docs() {
-    println!("========
+    println!("
+    ========
     Commands
     ========
     - A full list of commands in Brainblast
