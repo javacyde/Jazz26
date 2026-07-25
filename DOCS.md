@@ -4,7 +4,7 @@
 - `>`: Move pointer to the right by 1 cell
 - `<`: Move pointer to the left by 1 cell
 - `.`: Print ASCII char corresponding to current cell value (%256, so it stacks)
-- `,`: Take a single character as input, and assign its value to the current cell
+- `,`: Take a single character as input, and assign its value to the current cell. If multiple characters are inputted, only the first is taken.
 - `+`: Increment current cell value
 - `-`: Decrement current cell value
 - `[`: If current cell is 0, continue reading from corresponding `]`
