@@ -1,4 +1,4 @@
-use core::panic;
+use std::io::Read;
 use std::collections::HashMap;
 
 pub struct GlobalState<const STACKLEN: usize = 10> {
@@ -38,11 +38,7 @@ impl<'a, const MATSIZE: usize, const STACKLEN: usize> Executor<'a, MATSIZE, STAC
                 '-' => self.matrix[self.x][self.y] -= 1,
                 '.' => print!("{}", (self.matrix[self.x][self.y] % 256) as u8 as char),
                 '!' => print!("{}", self.matrix[self.x][self.y]),
-                ',' => {
-                    let mut input = String::new();
-                    std::io::stdin().read_line(&mut input).expect("Failed to read input");
-                    self.matrix[self.x][self.y] = input.trim().parse::<u32>().expect("Invalid input");
-                },
+                ',' => self.matrix[self.x][self.y] = std::io::stdin().bytes().next().and_then(|result| result.ok()).expect("Failed to get input.") as u32,
                 '{' => {
                     let to_insert = code[idx + 1].to_string() + &code[idx + 2].to_string();
                     idx += 3;
