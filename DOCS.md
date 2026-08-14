@@ -44,4 +44,4 @@ Direction of flow defaults to direction of last pointer movement command. Bear i
 - `m`: Multiply previous cell by current cell, and put resulting value in next cell
 - `d`: Integer divide previous cell by current cell (or vice versa), and put resulting value in next cell
 
-The 'direction' of subtraction and division will change in order to keep their results positive. If either the dividend or quotient are 0, the result will also be 0.
+The 'direction' of subtraction and division will change in order to keep their results positive. If either the dividend or divisor are 0, the result will also be 0.
